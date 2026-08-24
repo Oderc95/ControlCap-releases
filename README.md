@@ -1,9 +1,10 @@
 # ControlCap — versions publiées
 
 Ce dépôt ne contient **que les versions publiées** de ControlCap (contrôle
-qualité des données REDCap, CHU Grenoble Alpes) : une archive par version,
+qualité des données REDCap) : une archive par version,
 avec ses notes.
 
+- Lien des versions téléchargeables : https://github.com/Oderc95/ControlCap-releases/releases
 - **Télécharger la dernière version** : onglet *Releases* → archive
   `ControlCap-vX.Y.Z.zip` → dézipper → lancer `ControlCap.exe`.
 - **Mettre à jour** : fermer ControlCap, remplacer le dossier de
